@@ -1,4 +1,4 @@
--- DriveShift — Supabase SQL Schema
+-- ZeroNet — Supabase SQL Schema
 -- Run this once in the Supabase SQL editor.
 
 -- ─── users ───────────────────────────────────────────────────────────────────

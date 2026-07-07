@@ -1,17 +1,20 @@
-# DriveShift — Cloud Asset Migrator
+# ZeroNet — Cloud Asset Migrator
 
-DriveShift is a secure web application that allows users to connect multiple Google Drive accounts and seamlessly migrate files from a source Google Drive to a destination Google Drive. It features a modern, responsive user interface with real-time transfer tracking and support for large file migrations.
+ZeroNet is a secure web application that allows users to connect multiple Google Drive accounts and seamlessly migrate files from a source Google Drive to a destination Google Drive. It features a modern, responsive user interface with real-time transfer tracking, deep folder structure replication, and storage optimization.
 
 ---
 
 ## Features & Functionality
 
 * **Multi-Account OAuth Connection**: Authenticate and link multiple Google accounts (Personal, Work, Archive) within a single session.
-* **Asset Discovery**: Scan and display your Google Drive storage metrics and folder structures.
-* **Pipeline Migration**: Setup source and destination nodes to migrate files directly, retaining folder structures.
-* **Live Pipeline Visualization**: Track transfer progress, completion percentages, speeds, and status in real-time.
-* **Error Handling & Retries**: Automatic retries for individual files with full transaction logs for any failures.
-* **Secure Token Management**: OAuth tokens are encrypted at rest using Fernet encryption key rotation and are never exposed in plaintext.
+* **Hierarchical Folder Replication**: Recreates exact tree layouts, nested directories, and file structures from the source account on the destination account.
+* **Asset Discovery & Storage Profiler**: Scans the source cloud drives, displaying total storage quotas, consumed space, and granular file size metrics.
+* **Granular Migration Control**: Pick specific folders or initiate a full-drive migration pipeline from a source node to a destination node.
+* **Optional Source Space Reclamation (Cleanup)**: Safely delete successfully migrated assets from the source Google Drive to free up storage space, with verification safeguards.
+* **Real-time Pipeline Monitor**: View live transfer progress, completion status, current transfer speed, file sizes, and overall pipeline throughput.
+* **Error Tolerant Transits**: Automated retries for transit errors, complete with detailed error messages and transaction logs for failed objects.
+* **Secure Encryption Wrapper**: Plaintext OAuth credentials and tokens are encrypted at rest using AES/Fernet encryption before writing to the database.
+
 
 ---
 
@@ -33,7 +36,7 @@ To connect Google Drive accounts, you must create a project in the Google Cloud 
 
 1. **Create a Project**:
    * Open the [Google Cloud Console](https://console.cloud.google.com/).
-   * Click the project dropdown at the top and select **New Project**. Give it a name (e.g., `DriveShift`) and click **Create**.
+   * Click the project dropdown at the top and select **New Project**. Give it a name (e.g., `ZeroNet`) and click **Create**.
 
 2. **Enable Google Drive API**:
    * Go to the [API Library](https://console.cloud.google.com/apis/library).

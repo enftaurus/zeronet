@@ -38,10 +38,10 @@ settings = get_settings()
 
 # ── Application ───────────────────────────────────────────────────────────────
 app = FastAPI(
-    title="DriveShift API",
+    title="ZeroNet API",
     version="1.0.0",
     description=(
-        "Backend for DriveShift — Google Drive migration manager. "
+        "Backend for ZeroNet — Google Drive migration manager. "
         "Handles OAuth, token storage, and Drive operations."
     ),
 )
