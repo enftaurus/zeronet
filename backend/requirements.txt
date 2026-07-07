@@ -1,0 +1,32 @@
+# FastAPI
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+
+# Google OAuth & Drive
+authlib==1.6.1
+google-api-python-client==2.176.0
+google-auth==2.40.3
+google-auth-oauthlib==1.2.2
+google-auth-httplib2==0.2.0
+
+# HTTP Client
+httpx==0.28.1
+
+# Supabase
+supabase==2.16.0
+
+# Local Postgres (used when DB_MODE=local)
+psycopg2-binary==2.9.10
+
+# Environment / Settings
+pydantic==2.11.7
+pydantic-settings==2.10.1
+
+# Token encryption
+cryptography==44.0.0
+
+# Forms
+python-multipart==0.0.20
+
+# Logging
+loguru==0.7.3
