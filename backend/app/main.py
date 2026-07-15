@@ -68,3 +68,8 @@ app.include_router(migration_router)
 @app.get("/health", tags=["health"])
 async def health() -> dict:
     return {"status": "ok", "version": "1.0.0"}
+from fastapi import Response
+
+@app.head("/health")
+async def health_head():
+    return Response(status_code=200)

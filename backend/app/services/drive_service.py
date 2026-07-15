@@ -246,7 +246,6 @@ def check_folder_access(
             fileId=folder_id,
             fields="id, name, mimeType",
             supportsAllDrives=True,
-            includeItemsFromAllDrives=True,
         ).execute()
 
         if meta.get("mimeType") != FOLDER_MIME:
@@ -306,7 +305,6 @@ def list_external_folder(
         "q": f"'{folder_id}' in parents and trashed = false",
         "orderBy": "folder, name",
         "supportsAllDrives": True,
-        "includeItemsFromAllDrives": True,
     }
     if page_token:
         kwargs["pageToken"] = page_token
